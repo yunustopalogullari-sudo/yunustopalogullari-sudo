@@ -15,7 +15,7 @@ I build focused, tested tools for the unglamorous parts of shipping: getting a f
 #### Contributions elsewhere
 
 Fixes merged into [Remotion](https://github.com/remotion-dev/remotion), [tox](https://github.com/tox-dev/tox), [flake8-bugbear](https://github.com/PyCQA/flake8-bugbear), [holidays](https://github.com/vacanza/holidays), [Xpra](https://github.com/Xpra-org/xpra), [git-cola](https://github.com/git-cola/git-cola), [SoCo](https://github.com/SoCo/SoCo), [pymunk](https://github.com/viblo/pymunk) and other projects.
-[All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Ayunustopalogullari-sudo+is%3Amerged+-user%3Ayunustopalogullari-sudo)
+[All merged pull requests](https://github.com/search?q=author%3Ayunustopalogullari-sudo+is%3Apr+is%3Amerged+-user%3Ayunustopalogullari-sudo&type=pullrequests)
 
 #### How I work
 
