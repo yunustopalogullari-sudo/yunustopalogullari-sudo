@@ -9,6 +9,7 @@ I build focused, tested tools for the unglamorous parts of shipping: getting a f
 | [print-ready](https://github.com/yunustopalogullari-sudo/print-ready) | Preflight for print files: bleed, image resolution, colour, fonts. Fixes what is mechanical and draws the cut line. |
 | [de-site-launch](https://github.com/yunustopalogullari-sudo/de-site-launch) | Technical pre-launch check for websites of German businesses. Every finding cites its legal basis. Not legal advice. |
 | [ftp-safe-deploy](https://github.com/yunustopalogullari-sudo/ftp-safe-deploy) | Reversible FTP/FTPS deploys for shared hosting: backup first, verified upload, one-command restore. |
+| [agent-backstop](https://github.com/yunustopalogullari-sudo/agent-backstop) | A backstop for AI coding agents: snapshot and restore around shell commands, a stop check that runs your tests, a placeholder scan and a pre-send check. |
 | [tv-kiosk-setup](https://github.com/yunustopalogullari-sudo/tv-kiosk-setup) | Keeps an Android TV or TV box on one web page, over adb. |
 | [claude-skill-radar](https://github.com/yunustopalogullari-sudo/claude-skill-radar) | A daily scout for new Claude Code skills, ranked against your own projects. |
 
